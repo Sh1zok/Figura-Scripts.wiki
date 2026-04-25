@@ -7,5 +7,9 @@ Any action list, like a regular action, is created and placed on any page of the
 local myPage = action_wheel:newPage() -- Creating an Action Wheel Page
 local myActionList = myPage:newActionList() -- Creating an Action list
 ```
-***
 
+# Wiki Pages
+* ### [List Managing Methods](https://github.com/Sh1zok/Figura-Scripts/wiki/%5BActionLists%5D-List-Managing-Methods)
+* ### [Appearance](https://github.com/Sh1zok/Figura-Scripts/wiki/%5BActionLists%5D-Appearance)
+* ### [Creating the Action List itself](https://github.com/Sh1zok/Figura-Scripts/wiki/%5BActionLists%5D-Creating-the-Action-List-itselff)
+* ### [Globan onAction Methods](https://github.com/Sh1zok/Figura-Scripts/wiki/%5BActionLists%5D-Globan-onAction-Methods)
