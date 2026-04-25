@@ -6,10 +6,10 @@ Smoothie - A library created to replace SquAPI in commercial use. Since the SquA
 <h1 align=center>Functional</h1>
 
 
-* [Smooth Head](https://github.com/Sh1zok/Figura-Smoothie/wiki/Smooth-Head)
-* [Eyes](https://github.com/Sh1zok/Figura-Smoothie/wiki/Eyes)
-* [Ears](https://github.com/Sh1zok/Figura-Smoothie/wiki/Ears)
-* [Soft Body physics](https://github.com/Sh1zok/Figura-Smoothie/wiki/PhysicalSoftBody)
-* [Eyes Pivot](https://github.com/Sh1zok/Figura-Smoothie/wiki/Eyes-Pivot)
+* [Smooth Head](https://github.com/Sh1zok/Figura-Scripts/wiki/Smoothie-Smooth-Head)
+* [Eyes](https://github.com/Sh1zok/Figura-Scripts/wiki/Smoothie-Eyes)
+* [Ears](https://github.com/Sh1zok/Figura-Scripts/wiki/Smoothie-Ears)
+* [Soft Body physics](https://github.com/Sh1zok/Figura-Scripts/wiki/Smoothie-Physical-Soft-Body)
+* [Eyes Pivot](https://github.com/Sh1zok/Figura-Scripts/wiki/Smoothie-Eyes-Pivot)
 
 
