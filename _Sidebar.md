@@ -12,3 +12,6 @@
 * * ### [Eyes Pivot](https://github.com/Sh1zok/Figura-Scripts/wiki/Smoothie-Eyes-Pivot)
 * * ### [PhysicalSoftBody](https://github.com/Sh1zok/Figura-Scripts/wiki/Smoothie-Physical-Soft-Body)
 * * ### [Smooth Head](https://github.com/Sh1zok/Figura-Scripts/wiki/Smoothie-Smooth-Head)
+* ## [VoiceChatLib](https://github.com/Sh1zok/Figura-Scripts/wiki/VoiceChatLib)
+* * ### [Getting the data](https://github.com/Sh1zok/Figura-Scripts/wiki/%5BVoiceChatLib%5D-Getting-the-data)
+* * ### [Setting up the settings](https://github.com/Sh1zok/Figura-Scripts/wiki/%5BVoiceChatLib%5D-Setting-up-the-settings)
