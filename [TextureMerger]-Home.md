@@ -11,6 +11,7 @@ local mergedTexture = textures:mergeTextures(changeableTexture, changingTexture,
 |changeableTexture|Texture|Required|Bottom layer of the merged texture| Required |
 |changingTexture|Texture|Required|The top layer of the merged texture| Required |
 |mergedTextureName|string|Optional|Prefered name for the new texture|`merged.[UUID]`|
+|blendFactor|number|Optional|The strength of blending|`1`|
 
 **Returns:**
 |Type|Description|
