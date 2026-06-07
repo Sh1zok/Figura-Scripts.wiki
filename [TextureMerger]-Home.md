@@ -10,8 +10,9 @@ local mergedTexture = textures:mergeTextures(changeableTexture, changingTexture,
 |----|----|----------|-----------|-------|
 |changeableTexture|Texture|Required|Bottom layer of the merged texture| Required |
 |changingTexture|Texture|Required|The top layer of the merged texture| Required |
-|mergedTextureName|string|Optional|Prefered name for the new texture|`merged.[UUID]`|
 |blendingFactor|number|Optional|The strength of blending|`1`|
+|doNotUpdate|boolean|Optional|If true then texture wouldn't be [`:update()`](https://docs.figuramc.org/globals/Textures/Texture#update)'d|`false`|
+
 
 **Returns:**
 |Type|Description|
