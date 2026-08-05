@@ -8,7 +8,7 @@ If you want to learn how to work with my Figura scripts, just forgot something, 
 ## [Action Lists](https://github.com/Sh1zok/Figura-Scripts/wiki/%5BActionLists%5D-Home)
 * ### [List Managing Methods](https://github.com/Sh1zok/Figura-Scripts/wiki/%5BActionLists%5D-List-Managing-Methods)
 * ### [Appearance](https://github.com/Sh1zok/Figura-Scripts/wiki/%5BActionLists%5D-Appearance)
-* ### [Creating the Action List itself](https://github.com/Sh1zok/Figura-Scripts/wiki/%5BActionLists%5D-Creating-the-Action-List-itselff)
+* ### [Creating the Action List itself](https://github.com/Sh1zok/Figura-Scripts/wiki/%5BActionLists%5D-Creating-the-Action-List-itself)
 * ### [Globan onAction Methods](https://github.com/Sh1zok/Figura-Scripts/wiki/%5BActionLists%5D-Globan-onAction-Methods)
 ## [Smoothie](https://github.com/Sh1zok/Figura-Scripts/wiki/%5BSmoothie%5D-Home)
 * ### [Ears](https://github.com/Sh1zok/Figura-Scripts/wiki/%5BSmoothie%5D-Ears)
