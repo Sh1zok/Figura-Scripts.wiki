@@ -45,4 +45,17 @@ skinHandler:newSlot("Bottom", 2, "Shorts", {
 ```
 ### Items
 Items are the lowest part of the structure. Each item can include a texture that will be merged with the base texture when the item is equipped. A model parts table whose visibility will be changed when the item is equipped. `onEquip` and `onUnequip` are functions that will be executed when the item is equipped or unequipped.
-
+### Structure sketch example
+LooksCrafter API
+* Handler 1
+* * Boots slot
+* * * Goofy clown boots
+* * * White sneakers
+* * * Blue sneakers
+* * Shirts slot
+* * * Green T-shirt
+* * * Powdery shirt
+* * Hats slot
+* * * Cyan Bandana
+* * * Magenta Bandana
+* * * Brown Fedora
