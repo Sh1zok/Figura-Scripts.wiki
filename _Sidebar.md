@@ -15,4 +15,4 @@
 ## [VoiceChatLib](https://github.com/Sh1zok/Figura-Scripts/wiki/%5BVoiceChatLib%5D-Home)
 * ### [Getting the data](https://github.com/Sh1zok/Figura-Scripts/wiki/%5BVoiceChatLib%5D-Getting-the-data)
 * ### [Setting up the settings](https://github.com/Sh1zok/Figura-Scripts/wiki/%5BVoiceChatLib%5D-Setting-up-the-settings)
-## [TextureMerger](https://github.com/Sh1zok/Figura-Scripts/wiki/%5BTextureMerger%5D-Home)
+## [LooksCrafter](https://github.com/Sh1zok/Figura-Scripts/wiki/%5BLooksCrafter%5D-Home)
