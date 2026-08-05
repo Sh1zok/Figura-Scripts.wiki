@@ -27,6 +27,7 @@ skinHandler:newSlot("Boots", 1, false, {
     whiteSneakers = {
         texture = texture["assets.Boots.whiteSneakers.png"]
     }
+})
 
 -- Creates a slot for bottom items; 
 -- Priority = 2(Will be merged with the base texture after boots-like item);
