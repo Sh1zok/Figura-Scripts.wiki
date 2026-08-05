@@ -16,3 +16,6 @@
 * ### [Getting the data](https://github.com/Sh1zok/Figura-Scripts/wiki/%5BVoiceChatLib%5D-Getting-the-data)
 * ### [Setting up the settings](https://github.com/Sh1zok/Figura-Scripts/wiki/%5BVoiceChatLib%5D-Setting-up-the-settings)
 ## [LooksCrafter](https://github.com/Sh1zok/Figura-Scripts/wiki/%5BLooksCrafter%5D-Home)
+* ### [API](https://github.com/Sh1zok/Figura-Scripts/wiki/%5BLooksCrafter%5D-API)
+* ### [Handlers&Slots](https://github.com/Sh1zok/Figura-Scripts/wiki/%5BLooksCrafter%5D-HandlersAndSlots)
+* ### [Items](https://github.com/Sh1zok/Figura-Scripts/wiki/%5BLooksCrafter%5D-Items)
