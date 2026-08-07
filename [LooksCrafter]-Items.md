@@ -19,6 +19,9 @@ This is a very simple and basic example, in fact, each item may have more parame
 |`onEquip`|function|The function that will be executed when the item is equipped|
 |`unUnequip`|function|The function that will be executed when the item is Unequipped|
 
+> [!TIP]
+> The onEquip() and onUnequip() functions has a handler object parameter
+
 ## Example
 ```lua
 local looksAPI = require("your/path/to/LooksCrafter.lua")
@@ -42,8 +45,9 @@ looksAPI:newHandler(textures["Skin"]):newSlot("TestItems", 1, false, {
     },
     -- onEquip & onUnequip usage example
     Item4 = {
-        onEquip = function()
+        onEquip = function(handler)
             print("Hello, World!") -- Will print "Hello, World!" in the chat on equip
+            handler:setSlot("TestItems", false)
         end,
         onUnequip = function()
             print("Goodbye, World!") -- Will print "Goodbye, World!" in the chat on unequip
