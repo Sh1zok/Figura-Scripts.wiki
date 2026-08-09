@@ -168,24 +168,3 @@ setSyncCooldown()
 ```lua
 skinHandler:setSyncCooldown(30)
 ```
-***
-### `setMaxParallelSyncs()`
-Sets the maximum number of slots that can be synchronized at one time.
-
-> [!CAUTION]
-> Too large numbers can lead to temporary block on the Figura backend and loss of pings.
-
-**Parameters:**<br/>
-|Name|Type|Is required|Description|Default|
-|----|----|----------|-----------|-------|
-|newSyncMaxIterationsPerSync|number|Optional|The maximum number of slots that can be synchronized at one time|5|
-
-**Returns:**<br/>
-|Type|Description|
-|----|-----------|
-|table|Returns handler for chaining|
-
-**Example:**<br/>
-```lua
-skinHandler:setMaxParallelSyncs(7)
-```
